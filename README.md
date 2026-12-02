@@ -1,22 +1,45 @@
-# Berkan Kublay
+<div align="center">
 
-**Bilgisayar Mühendisliği · 3. sınıf**
+<h1>Berkan Kublay</h1>
 
-Bilgisayar mühendisliği öğrencisiyim. Öğrendiğim konuları uygulamaya dönüştürmek için masaüstü uygulamaları geliştiriyor, API entegrasyonu ve dosya tabanlı veri saklama üzerine çalışıyorum.
+<p><strong>Bilgisayar Mühendisliği · 3. sınıf</strong></p>
+
+<p>Masaüstü uygulamaları, API entegrasyonu ve dosya tabanlı veri saklama üzerine çalışıyorum.</p>
+
+<a href="https://www.linkedin.com/in/berkan-kublay-1121b9376/"><img alt="LinkedIn — Berkan Kublay" src="https://img.shields.io/badge/LinkedIn-Berkan%20Kublay-0A66C2?style=for-the-badge"></a>
+
+</div>
 
 ## Öne çıkan projeler
 
-| Proje | Açıklama |
-| --- | --- |
-| [Araç Kiralama](https://github.com/berkankublay8-sketch/AracKiralamaProjesi) | C# ile geliştirilmiş, rezervasyonları yöneten ve verileri JSON dosyalarında saklayan bir uygulama. |
-| [Java Swing Adam Asmaca](https://github.com/berkankublay8-sketch/JavaSwing-AdamAsmaca-Oyunu) | Java Swing ile geliştirilmiş, ipucu ve skor takibi içeren bir masaüstü oyunu. |
-| [Dünya Ülkeleri Bilgi Sistemi](https://github.com/berkankublay8-sketch/Java-DunyaUlkeleriBilgiSistemi) | REST API üzerinden ülke verilerini alan, filtreleyen ve karşılaştıran bir Java uygulaması. |
+### [Araç Kiralama](https://github.com/berkankublay8-sketch/AracKiralamaProjesi)
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![JSON](https://img.shields.io/badge/JSON-334155?style=flat-square)
+
+Araç rezervasyonlarını yönetir, tarih çakışmalarını denetler ve kayıtları JSON dosyalarında saklar.
+
+### [Java Swing Adam Asmaca](https://github.com/berkankublay8-sketch/JavaSwing-AdamAsmaca-Oyunu)
+
+![Java](https://img.shields.io/badge/Java-A84300?style=flat-square) ![Swing](https://img.shields.io/badge/Swing-334155?style=flat-square)
+
+İpucu ve skor takibi sunan bir masaüstü kelime oyunu.
+
+### [Dünya Ülkeleri Bilgi Sistemi](https://github.com/berkankublay8-sketch/Java-DunyaUlkeleriBilgiSistemi)
+
+![Java](https://img.shields.io/badge/Java-A84300?style=flat-square) ![REST API](https://img.shields.io/badge/REST%20API-334155?style=flat-square)
+
+Ülke verilerini REST API üzerinden alır, filtreler ve karşılaştırır.
 
 ## Kullandığım teknolojiler
 
-- **Programlama dilleri** — Python, Java, C#, JavaScript
-- **Web teknolojileri** — HTML, CSS
-- **Sürüm kontrolü** — Git, GitHub
+![Python](https://img.shields.io/badge/Python-245A81?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-A84300?style=flat-square)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-B93D21?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-B93D21?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
 
 ## İlgi alanlarım
 
@@ -24,7 +47,3 @@ Bilgisayar mühendisliği öğrencisiyim. Öğrendiğim konuları uygulamaya dö
 - Yapay zekâ, makine öğrenmesi ve veri bilimi
 - Sistem mühendisliği, robotik ve otonom sistemler
 - Sağlık teknolojileri
-
-## İletişim
-
-[LinkedIn](https://www.linkedin.com/in/berkan-kublay-1121b9376/)
