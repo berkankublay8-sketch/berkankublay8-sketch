@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <strong>İlgi Alanlarım</strong> · Yapay zekâ, makine öğrenmesi, veri bilimi ve sistem mühendisliği
+  <strong>İlgi Alanlarım</strong> · Yapay zekâ, makine öğrenmesi, sağlık teknolojileri, otonom araçlar, veri bilimi ve sistem mühendisliği
 </p>
 
 <h2 align="center">Diller ve Araçlar</h2>
