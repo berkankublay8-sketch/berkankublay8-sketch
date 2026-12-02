@@ -4,7 +4,7 @@
 
 Masaüstü uygulamaları, API entegrasyonu ve veri işleme üzerine projeler geliştiriyorum. Yapay zekâ, makine öğrenmesi, veri bilimi, yazılım ve sistem mühendisliğiyle ilgileniyorum.
 
-[LinkedIn](https://www.linkedin.com/in/berkan-kublay-1121b9376/)
+[LinkedIn](https://www.linkedin.com/in/berkan-kublay-1121b9376/) · [Medium](https://medium.com/@berkankublay8)
 
 ## Seçili projeler
 
