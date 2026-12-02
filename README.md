@@ -2,10 +2,16 @@
 
 <p align="center"><strong>Bilgisayar Mühendisliği Öğrencisi</strong></p>
 
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/berkan-kublay-1121b9376/"><img src="https://img.shields.io/badge/LinkedIn-10233D?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://medium.com/@berkankublay8"><img src="https://img.shields.io/badge/Medium-232830?style=flat-square&amp;logo=medium&amp;logoColor=BFE7FF" alt="Medium"></a>
+  <a href="https://www.linkedin.com/in/berkan-kublay-1121b9376/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://medium.com/@berkankublay8">
+    <img src="https://img.shields.io/badge/Medium-232830?style=flat-square" alt="Medium">
+  </a>
 </p>
+
 
 <p align="center">
   Web ve masaüstü uygulamaları geliştiriyorum. REST API’leri ve JSON ile çalışıyorum.
