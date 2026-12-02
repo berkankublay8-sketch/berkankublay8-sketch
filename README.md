@@ -1,12 +1,30 @@
-# Merhaba! Ben Berkan 👋
+# Berkan Kublay
 
-## 🚀 Hakkımda
+**Bilgisayar Mühendisliği · 3. sınıf**
 
-- 🎓 Bilgisayar Mühendisliği 3. sınıf öğrencisiyim.
-- 🤖 Yapay zekâ, makine öğrenmesi, veri bilimi, sağlık teknolojileri, robotik ve otonom sistemlerle ilgileniyorum.
-- 🧠 Öğrendiğim konuları küçükten büyüğe projeler geliştirerek pekiştirmeyi seviyorum.
-- 🛠️ Kullandığım teknolojiler: Python • Java • C# • HTML • CSS • JavaScript • Git • GitHub
+Bilgisayar mühendisliği öğrencisiyim. Öğrendiğim konuları uygulamaya dönüştürmek için masaüstü uygulamaları geliştiriyor, API entegrasyonu ve dosya tabanlı veri saklama üzerine çalışıyorum.
 
-## 📫 Bana Ulaşın
+## Öne çıkan projeler
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-berkankublay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/berkan-kublay-1121b9376/)
+| Proje | Açıklama |
+| --- | --- |
+| [Araç Kiralama](https://github.com/berkankublay8-sketch/AracKiralamaProjesi) | C# ile geliştirilmiş, rezervasyonları yöneten ve verileri JSON dosyalarında saklayan bir uygulama. |
+| [Java Swing Adam Asmaca](https://github.com/berkankublay8-sketch/JavaSwing-AdamAsmaca-Oyunu) | Java Swing ile geliştirilmiş, ipucu ve skor takibi içeren bir masaüstü oyunu. |
+| [Dünya Ülkeleri Bilgi Sistemi](https://github.com/berkankublay8-sketch/Java-DunyaUlkeleriBilgiSistemi) | REST API üzerinden ülke verilerini alan, filtreleyen ve karşılaştıran bir Java uygulaması. |
+
+## Kullandığım teknolojiler
+
+- **Programlama dilleri** — Python, Java, C#, JavaScript
+- **Web teknolojileri** — HTML, CSS
+- **Sürüm kontrolü** — Git, GitHub
+
+## İlgi alanlarım
+
+- Yazılım mühendisliği ve uçtan uca web geliştirme
+- Yapay zekâ, makine öğrenmesi ve veri bilimi
+- Sistem mühendisliği, robotik ve otonom sistemler
+- Sağlık teknolojileri
+
+## İletişim
+
+[LinkedIn](https://www.linkedin.com/in/berkan-kublay-1121b9376/)
