@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I’m Berkan Kublay</h1>
+<h1 align="center">Merhaba, ben Berkan Kublay</h1>
 
-<p align="center"><strong>Computer Engineering Student</strong></p>
+<p align="center"><strong>Bilgisayar Mühendisliği Öğrencisi</strong></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/berkan-kublay-1121b9376/"><img src="https://img.shields.io/badge/LinkedIn-10233D?style=flat-square" alt="LinkedIn"></a>
@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  I build web and desktop applications and work with REST APIs and JSON.
+  Web ve masaüstü uygulamaları geliştiriyorum. REST API’leri ve JSON ile çalışıyorum.
 </p>
 
 <p align="center">
-  <strong>Interests</strong> · Artificial intelligence, machine learning, data science, and systems engineering
+  <strong>İlgi Alanlarım</strong> · Yapay zekâ, makine öğrenmesi, veri bilimi ve sistem mühendisliği
 </p>
 
-<h2 align="center">Languages &amp; Tools</h2>
+<h2 align="center">Diller ve Araçlar</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="44" height="44" alt="Java">
@@ -25,4 +25,4 @@
   <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="44" height="44" alt="JavaScript">
 </p>
 
-<p align="center">Java Swing · REST APIs · JSON</p>
+<p align="center">Java Swing · REST API’leri · JSON</p>
