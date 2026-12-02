@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/250611354?v=4&amp;s=240" width="112" height="112" alt="Berkan Kublay GitHub profil fotoğrafı">
-</p>
-
 <h1 align="center">Berkan Kublay</h1>
 
 <p align="center"><strong>Bilgisayar Mühendisliği Öğrencisi · Computer Engineering Student</strong></p>
