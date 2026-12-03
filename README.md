@@ -10,6 +10,9 @@
   <a href="https://medium.com/@berkankublay8">
     <img src="https://img.shields.io/badge/Medium-232830?style=flat-square" alt="Medium">
   </a>
+  
+<img src="https://views-counter.vercel.app/badge?pageId=berkankublay8-sketch&amp;type=daily&amp;label=Bug%C3%BCnk%C3%BC%20G%C3%B6r%C3%BCnt%C3%BClenme&amp;leftColor=232830&amp;rightColor=0A66C2" alt="Günlük Profil Görüntülenme">
+
 </p>
 
 
